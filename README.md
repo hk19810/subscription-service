@@ -6,4 +6,3 @@ Loads subscription plans from YAML, renders renewal messages and bills customers
 
     mvn package
 
-Needs access to the Acme Nexus repository.
